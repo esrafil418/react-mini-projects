@@ -34,16 +34,16 @@ To use a component, uncomment both:
 # Create a new Vite project
 npm create vite@latest
 
-During the setup, you will be prompted to select a framework.
-
-1-Choose React.
-
-2-Then choose JavaScript (not TypeScript) when asked for variant.
-
 
 # Install dependencies
 npm install
 npm install react-icons axios
 ```
 
-This projects was inspired by HuXn WebDev 🙌
+During the setup, you will be prompted to select a framework.
+
+1-Choose React.
+
+2-Then choose JavaScript (not TypeScript) when asked for variant.
+
+(This projects was inspired by HuXn WebDev 🙌)

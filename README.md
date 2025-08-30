@@ -1,6 +1,6 @@
 # React Mini Projects
 
-A collection of small React projects built with **Vite + React** for practicing fundamentals.
+A collection of 9 mini React projects designed for beginners to practice fundamentals.
 
 ---
 
@@ -33,6 +33,13 @@ To use a component, uncomment both:
 ```bash
 # Create a new Vite project
 npm create vite@latest
+
+During the setup, you will be prompted to select a framework.
+
+1-Choose React.
+
+2-Then choose JavaScript (not TypeScript) when asked for variant.
+
 
 # Install dependencies
 npm install

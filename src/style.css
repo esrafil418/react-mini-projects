@@ -1,0 +1,486 @@
+/* ?-------------------------------------------- */
+/* ?-------------------------------------------- */
+
+/* !01. Counter Project styles  👇👇👇 */
+/* * {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background: #1d1c1c;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #e9e1e1;
+}
+
+.container .number {
+  font-size: 6rem;
+}
+
+.btns-container {
+  width: 40rem;
+  display: flex;
+  justify-content: space-around;
+  margin-top: 5rem;
+}
+
+.increment {
+  padding: 10px 20px;
+  border-radius: 100px;
+  font-size: 2rem;
+  background: #141517;
+  color: #fff;
+  cursor: pointer;
+} */
+/* !01. Counter Project styles  👆👆👆 */
+/* ?-------------------------------------------- */
+/* ?-------------------------------------------- */
+/* !02. Todo Project styles  👇👇👇 */
+/* * {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f2f3f7;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  background: #bdf3c0;
+  margin-top: -100px;
+  padding: 50px;
+  border-radius: 20px;
+}
+
+.container h1 {
+  color: #3d509c;
+  padding-bottom: 30px;
+
+}
+
+input {
+  padding: 15px;
+  border: none;
+  border-radius: 20px;
+  outline: none;
+  background: #f2f7e6;
+  width: 300px;
+  margin-right: 10px;
+}
+
+button {
+  border-radius: 100px;
+  background: #454545;
+  padding: 5px;
+  outline: none;
+  border: none;
+  color: #fff;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.todos-list {
+  margin-top: 3rem;
+}
+
+.todo {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f5f9eb;
+  padding: 7px 20px;
+  margin: 10px;
+  font-family: sans-serif;
+}
+
+.close {
+  padding: 5px 10px;
+  cursor: pointer;
+} */
+/* !02. Todo Project styles   👆👆👆 */
+/* ?-------------------------------------------- */
+/* ?-------------------------------------------- */
+/* !03. Meals API Project styles  👇👇👇 */
+/* * {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.items-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  margin: 10px;
+}
+
+.card {
+  background: rgb(255, 249, 249);
+  font-size: 12px;
+  color: rgb(68, 68, 68);
+  margin: 10px;
+  padding: 30px;
+  transition: 1s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.1);
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  font-family: sans-serif;
+  margin-top: 20px;
+}
+
+p {
+  font-weight: bold;
+}
+
+img {
+  border-radius: 5px;
+  height: 200px;
+  width: 300px;
+} */
+
+/* !03. Meals API Project styles  👆👆👆 */
+/* ?-------------------------------------------- */
+/* ?-------------------------------------------- */
+/* !04. Calculator Project styles  👇👇👇 */
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #1b1b1b;
+}
+
+.calculator {
+  position: relative;
+  display: grid;
+}
+
+.calculator .value {
+  grid-column: span 4;
+  height: 100px;
+  text-align: right;
+  border: none;
+  outline: none;
+  padding: 10px;
+  font-size: 18px;
+}
+
+.calculator span {
+  display: grid;
+  width: 60px;
+  height: 60px;
+  background: #292929;
+  place-items: center;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  color: #fff;
+}
+
+.calculator span:active {
+  background: rgb(255, 163, 26);
+  color: #fff;
+}
+
+.calculator span.clear {
+  grid-column: span 2;
+  width: 120px;
+  background: rgb(255, 163, 26);
+}
+
+.calculator span.plus {
+  grid-row: span 2;
+  height: 120px;
+}
+
+.calculator span.equal {
+  background: rgb(255, 163, 26);
+} */
+
+/* !04. Calculator Project styles  👆👆👆 */
+/* ?-------------------------------------------- */
+/* ?-------------------------------------------- */
+/* !05. Color Toggler Project styles  👇👇👇 */
+
+/* @import url("https://fonts.googleapis.com/css2?family=Bungee+Outline&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 10px 20px;
+  background: transparent;
+  cursor: pointer;
+}
+
+section.content h1 {
+  font-size: 5rem;
+  font-family: "Bungee Outline", cursive;
+  line-height: 80px;
+} */
+
+/* !05. Color Toggler Project styles  👆👆👆 */
+/* ?-------------------------------------------- */
+/* ?-------------------------------------------- */
+/* !06. Search Icon Project styles  👇👇👇 */
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: 0.7s ease;
+}
+
+button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 10px 20px;
+  background: transparent;
+  cursor: pointer;
+}
+
+input {
+  padding: 13px 12px;
+  background: transparent;
+  outline: none;
+  border: 1px solid #fff;
+  color: #fff;
+  border-radius: 2px;
+  box-shadow: 2px 2px 2px 1px rgb(35, 35, 35);
+} */
+
+/* !06. Search Icon Project styles  👆👆👆 */
+/* ?-------------------------------------------- */
+/* ?-------------------------------------------- */
+/* !07. Testimonials Project styles  👇👇👇 */
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #e8faff;
+}
+
+.testimonials {
+  margin: 0 auto;
+  text-align: center;
+  font-family: sans-serif;
+  border-radius: 10px;
+  padding: 40px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  background-color: #f0fdfe;
+}
+
+.testimonials-quote {
+  font-size: 22px;
+  font-style: italic;
+  margin-bottom: 10px;
+  color: #666;
+}
+
+.testimonials-author {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.testimonials-nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+.testimonials-nav button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #82e5ee;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.testimonials-nav button:hover {
+  background-color: #037680;
+}
+
+.testimonials-nav button:active {
+  transform: scale(0.95);
+} */
+
+/* !07. Testimonials Project styles  👆👆👆*/
+/* ?-------------------------------------------- */
+/* ?-------------------------------------------- */
+/* !08. Accordions Project styles  👇👇👇 */
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: rgb(36, 36, 36);
+  color: #fff;
+  font-family: sans-serif;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  border: 2px solid white;
+}
+
+.accordion-card {
+  margin: 20px;
+  padding: 20px;
+  background: rgb(73, 73, 73);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  width: 40rem;
+}
+
+.card-title {
+  display: flex;
+  justify-content: space-between;
+  width: 50rem;
+}
+
+.icon {
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+p.card-info {
+  width: 30rem;
+  padding: 20px 0;
+  line-height: 1.3;
+} */
+
+/* !08. Accordions Project styles  👆👆👆 */
+/* ?-------------------------------------------- */
+/* ?-------------------------------------------- */
+/* !09. Form Validation Project styles  👇👇👇 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background-image: linear-gradient(to right, #fff7c8 0%, #fa709a 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: #f3fffe;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 50rem;
+  height: 30rem;
+  box-shadow: 0.5px 0.5px 1px 1px rgb(255, 255, 223);
+}
+
+.card-image {
+  background: url("https://www.atlasandboots.com/wp-content/uploads/2019/05/ama-dablam2-most-beautiful-mountains-in-the-world-1024x683.jpg");
+  background-position: center;
+  background-size: cover;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+input {
+  padding: 10px 10px;
+  margin: 5px;
+  width: 20rem;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  outline: none;
+}
+
+.error {
+  font-family: sans-serif;
+  color: red;
+}
+
+.submit-btn {
+  width: 80%;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: transparent;
+  background: rgb(255, 90, 123);
+  cursor: pointer;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* !09. Form Validation Project styles  👆👆👆 */
+/* ?-------------------------------------------- */
+/* ?-------------------------------------------- */

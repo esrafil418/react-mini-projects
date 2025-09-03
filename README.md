@@ -36,7 +36,6 @@ npm create vite@latest
 
 
 # Install dependencies
-npm install
 npm install react-icons axios
 ```
 
